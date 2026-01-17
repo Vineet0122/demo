@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLITE | Luxury Companionship</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip to main content -->
+    <a href="#main-content" class="sr-only">Skip to main content</a>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">ÉLITE</a>
+                
+                <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-menu">
+                    <ul class="nav-links">
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav">
+        <a href="#home" class="mobile-nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#services" class="mobile-nav-item">
+            <i class="fas fa-gem"></i>
+            <span>Services</span>
+        </a>
+        <a href="#booking" class="mobile-nav-item">
+            <i class="fas fa-calendar-check"></i>
+            <span>Book</span>
+        </a>
+        <a href="#contact" class="mobile-nav-item">
+            <i class="fas fa-phone"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Luxury Companionship, Redefined</h1>
+                <p>Experience sophistication and discretion with our premium service. Connect with verified companions for unforgettable moments.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">
+                        <i class="fas fa-calendar-alt"></i> Book Now
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        <i class="fas fa-gem"></i> View Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-2">
+        <div class="container">
+            <div class="section-title">
+                <h2>Premium Services</h2>
+                <p>Choose from our exclusive range of experiences</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1560250056-07ba64664864?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Executive Companion" class="service-image">
+                    <div class="service-content">
+                        <h3>Executive Companion</h3>
+                        <p>Perfect for business events and formal occasions. Professional, discreet, and sophisticated.</p>
+                        <div class="service-price">
+                            <span class="price">$450</span>
+                            <a href="#booking" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Evening Companion" class="service-image">
+                    <div class="service-content">
+                        <h3>Evening Companion</h3>
+                        <p>For dinners, shows, and social events. Charming, engaging, and culturally aware.</p>
+                        <div class="service-price">
+                            <span class="price">$350</span>
+                            <a href="#booking" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Travel Companion" class="service-image">
+                    <div class="service-content">
+                        <h3>Travel Companion</h3>
+                        <p>Weekend getaways and travel experiences. Adventurous, adaptable, and professional.</p>
+                        <div class="service-price">
+                            <span class="price">$1200</span>
+                            <a href="#booking" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-2" style="background: var(--dark);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Client Experiences</h2>
+                <p>What our clients say about us</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Exceptional service and professionalism. Made my business trip unforgettable."</p>
+                    <div class="mt-1">
+                        <strong>Michael R.</strong>
+                        <div style="color: var(--gold);">★★★★★</div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p>"Discreet, professional, and exactly what I needed for the gala event. Highly recommend!"</p>
+                    <div class="mt-1">
+                        <strong>Sarah L.</strong>
+                        <div style="color: var(--gold);">★★★★★</div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p>"The travel companion service exceeded all expectations. Everything was perfectly arranged."</p>
+                    <div class="mt-1">
+                        <strong>James K.</strong>
+                        <div style="color: var(--gold);">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-2">
+        <div class="container">
+            <div class="section-title">
+                <h2>Book Your Experience</h2>
+                <p>Fill out the form below to request a booking</p>
+            </div>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i> Thank you! Your booking request has been submitted. We'll contact you shortly.
+            </div>
+            
+            <div class="booking-container">
+                <div class="booking-form">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="Your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="Your email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Service Type</label>
+                            <select class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="executive">Executive Companion - $450</option>
+                                <option value="evening">Evening Companion - $350</option>
+                                <option value="travel">Travel Companion - $1200</option>
+                                <option value="custom">Custom Experience</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Preferred Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Preferred Time</label>
+                                <select class="form-control" required>
+                                    <option value="">Select time</option>
+                                    <option value="morning">Morning (9AM-12PM)</option>
+                                    <option value="afternoon">Afternoon (1PM-5PM)</option>
+                                    <option value="evening">Evening (6PM-10PM)</option>
+                                    <option value="night">Night (10PM-2AM)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Special Requests</label>
+                            <textarea class="form-control" rows="3" placeholder="Any special requirements..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <span id="submitText">Submit Booking Request</span>
+                            <span class="loading" id="loadingSpinner" style="display: none;"></span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div>
+                    <h3>Why Choose Us?</h3>
+                    <p>We provide premium, discreet service with verified companions. Your satisfaction and privacy are our top priorities.</p>
+                    
+                    <ul class="features-list">
+                        <li>
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>Verified & Safe</strong>
+                                <p>All companions thoroughly vetted</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-user-check"></i>
+                            <div>
+                                <strong>Professional</strong>
+                                <p>Highly trained and discreet</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>24/7 Support</strong>
+                                <p>Always available for assistance</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <strong>Personalized</strong>
+                                <p>Tailored to your preferences</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-2">
+                        <p><strong>Need immediate assistance?</strong></p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'd%20like%20to%20book%20a%20service" 
+                           class="btn btn-whatsapp btn-full" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Section -->
+    <section id="contact" class="whatsapp-section py-2">
+        <div class="container">
+            <div class="text-center">
+                <div class="whatsapp-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h2>Instant WhatsApp Booking</h2>
+                <p class="mb-2">For fastest response, message us directly on WhatsApp</p>
+                <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20booking%20a%20service" 
+                   class="btn btn-whatsapp" target="_blank" style="min-width: 250px;">
+                    <i class="fab fa-whatsapp"></i> Start WhatsApp Chat
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>ÉLITE</h3>
+                    <p>Premium companionship service for discerning clients. Discretion and quality guaranteed.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> contact@elite-service.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Availability</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 ÉLITE Luxury Service. All rights reserved.</p>
+                <p class="mt-1" style="font-size: 0.8rem; opacity: 0.7;">For demonstration purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        const menuIcon = menuToggle.querySelector('i');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const isExpanded = navMenu.classList.contains('active');
+            menuToggle.setAttribute('aria-expanded', isExpanded);
+            menuIcon.classList.toggle('fa-bars');
+            menuIcon.classList.toggle('fa-times');
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+        
+        // Mobile bottom navigation
+        const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+        mobileNavItems.forEach(item => {
+            item.addEventListener('click', () => {
+                mobileNavItems.forEach(i => i.classList.remove('active'));
+                item.classList.add('active');
+            });
+        });
+        
+        // Form submission
+        const bookingForm = document.getElementById('bookingForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const submitText = document.getElementById('submitText');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+        const successMessage = document.getElementById('successMessage');
+        
+        // Set minimum date to today
+        const dateInput = document.querySelector('input[type="date"]');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+        
+        bookingForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Show loading state
+            submitText.style.display = 'none';
+            loadingSpinner.style.display = 'inline-block';
+            submitBtn.disabled = true;
+            
+            // Simulate API call
+            await new Promise(resolve => setTimeout(resolve, 1500));
+            
+            // Get form data
+            const formData = new FormData(bookingForm);
+            const data = Object.fromEntries(formData);
+            
+            // Create WhatsApp message
+            const serviceMap = {
+                'executive': 'Executive Companion',
+                'evening': 'Evening Companion',
+                'travel': 'Travel Companion',
+                'custom': 'Custom Experience'
+            };
+            
+            const whatsappMessage = `New Booking Request:%0A%0A` +
+                                   `Name: ${data['0']}%0A` +
+                                   `Phone: ${data['1']}%0A` +
+                                   `Email: ${data['2']}%0A` +
+                                   `Service: ${serviceMap[data['3']] || data['3']}%0A` +
+                                   `Date: ${data['4']}%0A` +
+                                   `Time: ${data['5']}%0A` +
+                                   `Requests: ${data['6'] || 'None'}`;
+            
+            // Show success message
+            successMessage.style.display = 'block';
+            
+            // Reset form
+            bookingForm.reset();
+            
+            // Reset button state
+            submitText.style.display = 'inline';
+            loadingSpinner.style.display = 'none';
+            submitBtn.disabled = false;
+            
+            // Scroll to success message
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Open WhatsApp after delay
+            setTimeout(() => {
+                window.open(`https://wa.me/1234567890?text=${encodeURIComponent(whatsappMessage)}`, '_blank');
+            }, 1000);
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.style.display = 'none';
+            }, 5000);
+        });
+        
+        // Back to top button
+        const backToTop = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Update active navigation based on scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links a, .mobile-nav-item');
+        
+        function updateActiveNav() {
+            let scrollY = window.pageYOffset;
+            
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                    
+                    // Update mobile bottom nav
+                    const mobileNavItem = document.querySelector(`.mobile-nav-item[href="#${sectionId}"]`);
+                    if (mobileNavItem) {
+                        mobileNavItems.forEach(item => item.classList.remove('active'));
+                        mobileNavItem.classList.add('active');
+                    }
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', updateActiveNav);
+        
+        // Image loading optimization
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.loading = 'lazy';
+        });
+        
+        // Touch-friendly form inputs
+        const formControls = document.querySelectorAll('.form-control');
+        formControls.forEach(control => {
+            control.addEventListener('focus', () => {
+                control.parentElement.classList.add('focused');
+            });
+            
+            control.addEventListener('blur', () => {
+                control.parentElement.classList.remove('focused');
+            });
+        });
+        
+        // Prevent zoom on double-tap for mobile
+        let lastTouchEnd = 0;
+        document.addEventListener('touchend', (event) => {
+            const now = Date.now();
+            if (now - lastTouchEnd <= 300) {
+                event.preventDefault();
+            }
+            lastTouchEnd = now;
+        }, false);
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                navMenu.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            }
+            
+            // Tab navigation trap for mobile menu
+            if (navMenu.classList.contains('active')) {
+                const focusableElements = navMenu.querySelectorAll('a, button');
+                const firstElement = focusableElements[0];
+                const lastElement = focusableElements[focusableElements.length - 1];
+                
+                if (e.key === 'Tab') {
+                    if (e.shiftKey) {
+                        if (document.activeElement === firstElement) {
+                            e.preventDefault();
+                            lastElement.focus();
+                        }
+                    } else {
+                        if (document.activeElement === lastElement) {
+                            e.preventDefault();
+                            firstElement.focus();
+                        }
+                    }
+                }
+            }
+        });
+        
+        // Service card click enhancement
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                if (!e.target.closest('a')) {
+                    const bookBtn = card.querySelector('a');
+                    bookBtn.click();
+                }
+            });
+            
+            // Touch feedback
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+            });
+            
+            card.addEventListener('touchend', () => {
+                card.style.transform = '';
+            });
+        });
+        
+        // Initialize
+        updateActiveNav();
+    </script>
+</body>
+</html>
